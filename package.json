@@ -1,0 +1,6 @@
+{
+  "name": "our-museum",
+  "version": "1.0.0",
+  "description": "A walkable 3D photo museum (Three.js)",
+  "scripts": { "start": "npx serve ." }
+}
